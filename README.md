@@ -18,14 +18,14 @@
 需要 Node.js 18 或更新版本。克隆仓库后进入项目目录，直接启动内置静态服务，无需安装任何依赖。
 
 ```bash
-git clone https://github.com/ya-chang/card-pack-simulator.git
+git clone https://github.com/yac0v0/card-pack-simulator.git
 cd card-pack-simulator
 npm start
 ```
 
 打开 [http://127.0.0.1:4180/](http://127.0.0.1:4180/)。如果端口已被占用，以终端输出的地址为准。
 
-也可以直接访问线上演示：[https://ya-chang.github.io/card-pack-simulator/](https://ya-chang.github.io/card-pack-simulator/)
+也可以直接访问线上演示：[https://yac0v0.github.io/card-pack-simulator/](https://yac0v0.github.io/card-pack-simulator/)
 
 ## 🎮 操作指南
 
