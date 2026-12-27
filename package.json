@@ -20,9 +20,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ya-chang/card-pack-simulator.git"
+    "url": "https://github.com/yac0v0/card-pack-simulator.git"
   },
-  "homepage": "https://github.com/ya-chang/card-pack-simulator#readme",
+  "homepage": "https://github.com/yac0v0/card-pack-simulator#readme",
   "engines": {
     "node": ">=18.0.0"
   }
